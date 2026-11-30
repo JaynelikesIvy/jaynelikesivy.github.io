@@ -244,6 +244,7 @@ void DrawBlogFromFile(ui16 w, ui16 h)
   if(GuiButton((Rectangle){150, 100, 200, 50}, "Return.")){ websiteState = BLOG;}
 
   DrawText(TextFormat("%s", GetFileNameWithoutExt(blogList.paths[currBlog])), w/3, 150, 45, LIGHTGRAY);
+  
 
   DrawText(blogBuff, 150, 250, 24, BLACK);
   #endif
@@ -370,7 +371,14 @@ int main(void)
     DrawText("THIS WONT WORK, THIS ONLY WORKS ON WEB!!!", 100, 0, 24, RED);
   }
   #endif
+
+  UnloadTexture(gifs[0].GIFsheet);
+  UnloadTexture(gifs[1].GIFsheet);
+  UnloadTexture(gifs[2].GIFsheet);
+  UnloadTexture(gifs[3].GIFsheet);
+  UnloadTexture(gifs[4].GIFsheet);
   
+  UnloadDirectoryFiles(blogList);
   CloseWindow();
   return 0;
 }

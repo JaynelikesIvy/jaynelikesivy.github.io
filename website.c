@@ -232,6 +232,7 @@ void DrawBlog(ui16 w, ui16 h)
   if(currPage != 0){ if(GuiButton((Rectangle){w/2 - 50, h-200, 50, 50}, "<")) currPage--;}
   if(currPage != page){ if(GuiButton((Rectangle){w/2 + 200, h-200, 50, 50}, ">")) currPage++;}
   if(GuiButton((Rectangle){w/2, h-200, 200, 50}, "Return.")) websiteState = MAINMENU;
+  if(page > 0) DrawText(TextFormat("page: %d/%d", currPage+1, page+1), w/2 + 300, h-200, 24, BLACK);
 
   #endif
 }

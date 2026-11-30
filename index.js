@@ -72,7 +72,7 @@ var ENVIRONMENT_IS_SHELL = !ENVIRONMENT_IS_WEB && !ENVIRONMENT_IS_NODE && !ENVIR
 
 // --pre-jses are emitted after the Module integration code, so that they can
 // refer to Module (if they choose; they can also define Module)
-// include: C:\Users\marku\AppData\Local\Temp\tmpghknhk_o.js
+// include: C:\Users\marku\AppData\Local\Temp\tmpllahyqns.js
 if (!Module["expectedDataFileDownloads"]) Module["expectedDataFileDownloads"] = 0;
 
 Module["expectedDataFileDownloads"]++;
@@ -237,23 +237,23 @@ Module["expectedDataFileDownloads"]++;
   });
 }))();
 
-// end include: C:\Users\marku\AppData\Local\Temp\tmpghknhk_o.js
-// include: C:\Users\marku\AppData\Local\Temp\tmpf2cnsqpm.js
+// end include: C:\Users\marku\AppData\Local\Temp\tmpllahyqns.js
+// include: C:\Users\marku\AppData\Local\Temp\tmpq6qv0ulp.js
 // All the pre-js content up to here must remain later on, we need to run
 // it.
 if ((typeof ENVIRONMENT_IS_WASM_WORKER !== "undefined" && ENVIRONMENT_IS_WASM_WORKER) || (typeof ENVIRONMENT_IS_PTHREAD !== "undefined" && ENVIRONMENT_IS_PTHREAD) || (typeof ENVIRONMENT_IS_AUDIO_WORKLET !== "undefined" && ENVIRONMENT_IS_AUDIO_WORKLET)) Module["preRun"] = [];
 
 var necessaryPreJSTasks = Module["preRun"].slice();
 
-// end include: C:\Users\marku\AppData\Local\Temp\tmpf2cnsqpm.js
-// include: C:\Users\marku\AppData\Local\Temp\tmpca3f_oq6.js
+// end include: C:\Users\marku\AppData\Local\Temp\tmpq6qv0ulp.js
+// include: C:\Users\marku\AppData\Local\Temp\tmpiifct1lx.js
 if (!Module["preRun"]) throw "Module.preRun should exist because file support used it; did a pre-js delete it?";
 
 necessaryPreJSTasks.forEach(task => {
   if (Module["preRun"].indexOf(task) < 0) throw "All preRun tasks that exist before user pre-js code should remain after; did you replace Module or modify Module.preRun?";
 });
 
-// end include: C:\Users\marku\AppData\Local\Temp\tmpca3f_oq6.js
+// end include: C:\Users\marku\AppData\Local\Temp\tmpiifct1lx.js
 var programArgs = [];
 
 var thisProgram = "./this.program";
@@ -8492,28 +8492,28 @@ function checkIncomingModuleAPI() {
 }
 
 var ASM_CONSTS = {
-  51875: () => {
+  51891: () => {
     if (document.fullscreenElement) return 1;
   },
-  51921: () => Module.canvas.width,
-  51953: () => parseInt(Module.canvas.style.width),
-  52001: () => {
+  51937: () => Module.canvas.width,
+  51969: () => parseInt(Module.canvas.style.width),
+  52017: () => {
     document.exitFullscreen();
   },
-  52028: () => {
+  52044: () => {
     setTimeout(function() {
       Module.requestFullscreen(false, false);
     }, 100);
   },
-  52100: () => {
+  52116: () => {
     if (document.fullscreenElement) return 1;
   },
-  52146: () => Module.canvas.width,
-  52178: () => screen.width,
-  52203: () => {
+  52162: () => Module.canvas.width,
+  52194: () => screen.width,
+  52219: () => {
     document.exitFullscreen();
   },
-  52230: $0 => {
+  52246: $0 => {
     const canvasId = UTF8ToString($0);
     setTimeout(function() {
       Module.requestFullscreen(false, true);
@@ -8522,54 +8522,54 @@ var ASM_CONSTS = {
       }, 100);
     }, 100);
   },
-  52424: () => window.innerWidth,
-  52450: () => window.innerHeight,
-  52477: () => {
+  52440: () => window.innerWidth,
+  52466: () => window.innerHeight,
+  52493: () => {
     if (document.fullscreenElement) return 1;
   },
-  52523: () => Module.canvas.width,
-  52555: () => parseInt(Module.canvas.style.width),
-  52603: () => {
+  52539: () => Module.canvas.width,
+  52571: () => parseInt(Module.canvas.style.width),
+  52619: () => {
     if (document.fullscreenElement) return 1;
   },
-  52649: () => Module.canvas.width,
-  52681: () => screen.width,
-  52706: () => window.innerWidth,
-  52732: () => window.innerHeight,
-  52759: () => {
+  52665: () => Module.canvas.width,
+  52697: () => screen.width,
+  52722: () => window.innerWidth,
+  52748: () => window.innerHeight,
+  52775: () => {
     if (document.fullscreenElement) return 1;
   },
-  52805: () => Module.canvas.width,
-  52837: () => screen.width,
-  52862: () => {
+  52821: () => Module.canvas.width,
+  52853: () => screen.width,
+  52878: () => {
     document.exitFullscreen();
   },
-  52889: () => {
+  52905: () => {
     if (document.fullscreenElement) return 1;
   },
-  52935: () => Module.canvas.width,
-  52967: () => parseInt(Module.canvas.style.width),
-  53015: () => {
+  52951: () => Module.canvas.width,
+  52983: () => parseInt(Module.canvas.style.width),
+  53031: () => {
     document.exitFullscreen();
   },
-  53042: $0 => {
+  53058: $0 => {
     Module.canvas.style.opacity = $0;
   },
-  53080: () => screen.width,
-  53105: () => screen.height,
-  53131: () => window.screenX,
-  53158: () => window.screenY,
-  53185: () => window.devicePixelRatio,
-  53221: $0 => {
+  53096: () => screen.width,
+  53121: () => screen.height,
+  53147: () => window.screenX,
+  53174: () => window.screenY,
+  53201: () => window.devicePixelRatio,
+  53237: $0 => {
     navigator.clipboard.writeText(UTF8ToString($0));
   },
-  53274: $0 => {
+  53290: $0 => {
     Module.canvas.style.cursor = UTF8ToString($0);
   },
-  53325: () => {
+  53341: () => {
     Module.canvas.style.cursor = "none";
   },
-  53362: ($0, $1, $2, $3) => {
+  53378: ($0, $1, $2, $3) => {
     try {
       navigator.getGamepads()[$0].vibrationActuator.playEffect("dual-rumble", {
         startDelay: 0,
@@ -8583,17 +8583,17 @@ var ASM_CONSTS = {
       } catch (e) {}
     }
   },
-  53618: $0 => {
+  53634: $0 => {
     Module.canvas.style.cursor = UTF8ToString($0);
   },
-  53669: () => {
+  53685: () => {
     if (document.pointerLockElement) return 1;
   },
-  53716: () => {
+  53732: () => {
     if (document.fullscreenElement) return 1;
   },
-  53762: () => window.innerWidth,
-  53788: () => window.innerHeight
+  53778: () => window.innerWidth,
+  53804: () => window.innerHeight
 };
 
 function canvas_get_width() {

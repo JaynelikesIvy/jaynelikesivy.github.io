@@ -72,7 +72,7 @@ var ENVIRONMENT_IS_SHELL = !ENVIRONMENT_IS_WEB && !ENVIRONMENT_IS_NODE && !ENVIR
 
 // --pre-jses are emitted after the Module integration code, so that they can
 // refer to Module (if they choose; they can also define Module)
-// include: C:\Users\marku\AppData\Local\Temp\tmpgalqkn41.js
+// include: C:\Users\marku\AppData\Local\Temp\tmpi8w1qi9e.js
 if (!Module["expectedDataFileDownloads"]) Module["expectedDataFileDownloads"] = 0;
 
 Module["expectedDataFileDownloads"]++;
@@ -209,12 +209,12 @@ Module["expectedDataFileDownloads"]++;
       "start": 3324,
       "end": 4769
     }, {
-      "filename": "/blogs/[26,12,01-2] Claude, generate ts.txt",
+      "filename": "/blogs/[26,12,01-1] Gender fuckery.txt",
       "start": 4769,
-      "end": 5541
+      "end": 6436
     }, {
-      "filename": "/blogs/[26,12,01] Gender fuckery.txt",
-      "start": 5541,
+      "filename": "/blogs/[26,12,01-2] Claude, generate ts.txt",
+      "start": 6436,
       "end": 7208
     }, {
       "filename": "/gifs/AlienCat.png",
@@ -245,23 +245,23 @@ Module["expectedDataFileDownloads"]++;
   });
 }))();
 
-// end include: C:\Users\marku\AppData\Local\Temp\tmpgalqkn41.js
-// include: C:\Users\marku\AppData\Local\Temp\tmpidobafc9.js
+// end include: C:\Users\marku\AppData\Local\Temp\tmpi8w1qi9e.js
+// include: C:\Users\marku\AppData\Local\Temp\tmp3lwdmxww.js
 // All the pre-js content up to here must remain later on, we need to run
 // it.
 if ((typeof ENVIRONMENT_IS_WASM_WORKER !== "undefined" && ENVIRONMENT_IS_WASM_WORKER) || (typeof ENVIRONMENT_IS_PTHREAD !== "undefined" && ENVIRONMENT_IS_PTHREAD) || (typeof ENVIRONMENT_IS_AUDIO_WORKLET !== "undefined" && ENVIRONMENT_IS_AUDIO_WORKLET)) Module["preRun"] = [];
 
 var necessaryPreJSTasks = Module["preRun"].slice();
 
-// end include: C:\Users\marku\AppData\Local\Temp\tmpidobafc9.js
-// include: C:\Users\marku\AppData\Local\Temp\tmp0pyqemhz.js
+// end include: C:\Users\marku\AppData\Local\Temp\tmp3lwdmxww.js
+// include: C:\Users\marku\AppData\Local\Temp\tmpjxl4kekd.js
 if (!Module["preRun"]) throw "Module.preRun should exist because file support used it; did a pre-js delete it?";
 
 necessaryPreJSTasks.forEach(task => {
   if (Module["preRun"].indexOf(task) < 0) throw "All preRun tasks that exist before user pre-js code should remain after; did you replace Module or modify Module.preRun?";
 });
 
-// end include: C:\Users\marku\AppData\Local\Temp\tmp0pyqemhz.js
+// end include: C:\Users\marku\AppData\Local\Temp\tmpjxl4kekd.js
 var programArgs = [];
 
 var thisProgram = "./this.program";

@@ -1,0 +1,10 @@
+Another blog on the same day ? more likely than you think!
+just got off the dysphoria rant and now I wanna write about claude.
+moslty because I keep hearing it in the context that developers who finally make
+a good update used claude (most notably in skyblock), and like, yeah its super likely
+people think its a joke, but also feels kinda sucky, I mean, imagine making something
+people like only for people to assume you automated the whole ass thing. Its probably
+not that deep but man, kinda sucks, LLM's are a tool not a replacement and imagine people
+saying ur so bad you HAVE to have used an LLM to make something you worked on. big sucky.
+Oh well whatever. mostly made this as well to see if it could fix a bug with the site I added 
+(profetional dev ik)..

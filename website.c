@@ -198,7 +198,7 @@ void CacheNewBlog(void)
   while(fgets(buff, sizeof(buff), file))
   {
     strcat(blogBuff, buff);
-    blogBuff[strlen(blogBuff)-2] = space[0]; //remove question marks, makes last line kinda buggy but I can adapt.
+    blogBuff[strlen(blogBuff)-2] = space[0]; //remove weird question marks, makes last line kinda buggy but I can adapt.
   }
   fclose(file);
 }

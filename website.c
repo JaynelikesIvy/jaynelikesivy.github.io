@@ -226,7 +226,7 @@ void DrawBlog(ui16 w, ui16 h)
       }
     }
     row++;
-    if(row >= 7 && i != blogList.count){ row = 0; page++;}
+    if(row >= 7 && i != blogList.count && i < blogList.count){ row = 0; page++;}
   }
 
   if(currPage != 0){ if(GuiButton((Rectangle){w/2 - 50, h-200, 50, 50}, "<")) currPage--;}

@@ -72,7 +72,7 @@ var ENVIRONMENT_IS_SHELL = !ENVIRONMENT_IS_WEB && !ENVIRONMENT_IS_NODE && !ENVIR
 
 // --pre-jses are emitted after the Module integration code, so that they can
 // refer to Module (if they choose; they can also define Module)
-// include: C:\Users\marku\AppData\Local\Temp\tmpud6htrv3.js
+// include: C:\Users\marku\AppData\Local\Temp\tmpubef5onh.js
 if (!Module["expectedDataFileDownloads"]) Module["expectedDataFileDownloads"] = 0;
 
 Module["expectedDataFileDownloads"]++;
@@ -231,53 +231,53 @@ Module["expectedDataFileDownloads"]++;
     }, {
       "filename": "/blogs/[26,12,08] Sports suck.txt",
       "start": 9184,
-      "end": 9903
+      "end": 10145
     }, {
       "filename": "/gifs/AlienCat.png",
-      "start": 9903,
-      "end": 4241592
+      "start": 10145,
+      "end": 4241834
     }, {
       "filename": "/gifs/CMyBeloved.png",
-      "start": 4241592,
-      "end": 6462440
+      "start": 4241834,
+      "end": 6462682
     }, {
       "filename": "/gifs/GezebelleGaburgably.png",
-      "start": 6462440,
-      "end": 8888824
+      "start": 6462682,
+      "end": 8889066
     }, {
       "filename": "/gifs/KonaDance.png",
-      "start": 8888824,
-      "end": 12805453
+      "start": 8889066,
+      "end": 12805695
     }, {
       "filename": "/gifs/floof.png",
-      "start": 12805453,
-      "end": 15631177
+      "start": 12805695,
+      "end": 15631419
     }, {
       "filename": "/lavanda/style_lavanda.rgs",
-      "start": 15631177,
-      "end": 15635529
+      "start": 15631419,
+      "end": 15635771
     } ],
-    "remote_package_size": 15635529
+    "remote_package_size": 15635771
   });
 }))();
 
-// end include: C:\Users\marku\AppData\Local\Temp\tmpud6htrv3.js
-// include: C:\Users\marku\AppData\Local\Temp\tmp_vnh2r3a.js
+// end include: C:\Users\marku\AppData\Local\Temp\tmpubef5onh.js
+// include: C:\Users\marku\AppData\Local\Temp\tmpcx2nkl6j.js
 // All the pre-js content up to here must remain later on, we need to run
 // it.
 if ((typeof ENVIRONMENT_IS_WASM_WORKER !== "undefined" && ENVIRONMENT_IS_WASM_WORKER) || (typeof ENVIRONMENT_IS_PTHREAD !== "undefined" && ENVIRONMENT_IS_PTHREAD) || (typeof ENVIRONMENT_IS_AUDIO_WORKLET !== "undefined" && ENVIRONMENT_IS_AUDIO_WORKLET)) Module["preRun"] = [];
 
 var necessaryPreJSTasks = Module["preRun"].slice();
 
-// end include: C:\Users\marku\AppData\Local\Temp\tmp_vnh2r3a.js
-// include: C:\Users\marku\AppData\Local\Temp\tmpl4914ffz.js
+// end include: C:\Users\marku\AppData\Local\Temp\tmpcx2nkl6j.js
+// include: C:\Users\marku\AppData\Local\Temp\tmp1gh1a2ea.js
 if (!Module["preRun"]) throw "Module.preRun should exist because file support used it; did a pre-js delete it?";
 
 necessaryPreJSTasks.forEach(task => {
   if (Module["preRun"].indexOf(task) < 0) throw "All preRun tasks that exist before user pre-js code should remain after; did you replace Module or modify Module.preRun?";
 });
 
-// end include: C:\Users\marku\AppData\Local\Temp\tmpl4914ffz.js
+// end include: C:\Users\marku\AppData\Local\Temp\tmp1gh1a2ea.js
 var programArgs = [];
 
 var thisProgram = "./this.program";
